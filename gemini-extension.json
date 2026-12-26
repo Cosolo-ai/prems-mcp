@@ -1,0 +1,10 @@
+{
+  "name": "prems",
+  "version": "2.3.0",
+  "description": "Finds buyers, drafts messages, books meetings. You send.",
+  "mcpServers": {
+    "prems": {
+      "httpUrl": "https://prems.ai/mcp"
+    }
+  }
+}

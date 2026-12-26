@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.prems/leadsniper",
+  "title": "Prems AI (LeadSniper)",
+  "description": "The outbound agency inside your assistant: find, check, draft, book. A person sends, never Prems.",
+  "websiteUrl": "https://prems.ai",
+  "repository": {
+    "url": "https://github.com/Cosolo-ai/prems-mcp",
+    "source": "github"
+  },
+  "version": "2.3.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://prems.ai/mcp"
+    }
+  ]
+}
